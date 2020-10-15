@@ -1,0 +1,7 @@
+Have you ever had issues with a program using excessive amounts of memory or disk space and slowing down your computer? If so, how did you identify and solve the problem?
+
+Yes, for the past few years I have used Discord as a means of communication between me and my friends, but often Discord brought considerable slowdowns to the table. I identified that it was Discord causing the problem by opening up Task Manager and seeing how much of a memory hog the program was. I solved the problem by looking for alternate ways to use Discord - the way I found worked best was to use a different version of Discord that could be opened on my Internet browser, instead of the downloadable Discord program that the site encouraged me to use.
+
+Talk about your experience with using flash memory (for example, USB flash drives) in the past. Do you think making hard drives out of flash memory rather than spinning disks would be a good decision? (We'll be discussing drives like this in more detail in a couple of weeks!)
+
+I used to use a flash drive to load data for a video game called “Super Mario Bros. X” a while back. It was for an older laptop which is now defunct, but I used the flash drive a month ago and discovered that the Super Mario Bros. X data was still on there. I think that using a flash memory drive, or SSD, is a good decision because it is faster than ordinary spinning disk drives. However, the cost of making them is a concern, and I don’t know if everybody would be willing to pay for them if all drives were SSDs in the future.
