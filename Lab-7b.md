@@ -1,1 +1,1 @@
-# I can't post my own images on here because they don't have their own URLs! See my copy of Lab 7b: Creating Your Own Virtual Machine for the images.
+# I can't post my own images on here because they don't have their own URLs! See my copy of Lab 7b: Creating Your Own Virtual Machine for the images. Link is here for your convenience: https://docs.google.com/document/d/1fDTxmBaqgUZ16iMzsKXwioAep4B83mb_7VClkRsTTr4/edit
