@@ -1,4 +1,4 @@
-# I can't post my own images on here because they don't have their own URLs! See my copy of Lab 7b: Creating Your Own Virtual Machine for the images. The link to it, for your convenience: https://docs.google.com/document/d/1wiDLlzdNZ1nfHqYMoCTvgwcdsc5wiEDJJ4P1ZNW7_kM/edit?usp=sharing
+### I can't post my own images on here because they don't have their own URLs! See my copy of Lab 7b: Creating Your Own Virtual Machine for the images. The link to it, for your convenience: https://docs.google.com/document/d/1wiDLlzdNZ1nfHqYMoCTvgwcdsc5wiEDJJ4P1ZNW7_kM/edit?usp=sharing
 
 Using nslookup for the website:
 
