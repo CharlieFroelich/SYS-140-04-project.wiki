@@ -1,4 +1,4 @@
-# I can't post my own images on here because they don't have their own URLs! See my copy of Lab 7: Accessibility Options for the images.
+### I can't post my own images on here because they don't have their own URLs! See my copy of Lab 7: Accessibility Options for the images. Link to the document, for your convenience: https://docs.google.com/document/d/1ZKylggMVxPP8QSMqHJ_-oZAIz22r_p_CA4k2MY1TFZU/edit
 
 Part 1
 175% display setting enabled:
